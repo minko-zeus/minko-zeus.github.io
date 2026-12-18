@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.zeus.money",
+    "sha256_cert_fingerprints": ["AC:32:7C:E1:20:3F:86:59:06:44:92:0C:04:84:89:06:08:89:37:C6:C3:18:9E:5A:66:C2:96:8A:42:67:EF:DE"]
+  }
+}]
